@@ -49676,5 +49676,1302 @@
    "sha256": "e5ed8d764675dde569328de127981ac904b49e975204749ff8045ca9e356a9c7"
   },
   "topic_id": "asking-for-counter-space"
+ },
+ {
+  "asset_intent": {
+   "arousal": 0.3,
+   "audio_intent": {
+    "arousal": 0.2,
+    "avoid": [
+     "loud build-up",
+     "dramatic strings",
+     "upbeat dance beat",
+     "comedy sound effects",
+     "sad piano swell"
+    ],
+    "emotional_role": "hold the awkward pause without making it dramatic or sad",
+    "energy": 0.25,
+    "instrumentation": [
+     "soft piano",
+     "light guitar"
+    ],
+    "rhythmic_density": "sparse",
+    "tempo_preference": "slow",
+    "texture": [
+     "soft",
+     "warm",
+     "low-fi"
+    ],
+    "trend_hashtags": [
+     "#awkwardpause",
+     "#dinnerout"
+    ],
+    "trend_keywords": [
+     "quiet restaurant pause",
+     "awkward dinner moment"
+    ],
+    "valence": -0.1,
+    "vocal_policy": "instrumental_preferred"
+   },
+   "camera_perspective": "observer",
+   "compiled_at": "2026-12-04T17:32:15Z",
+   "compiled_by": "llm:meta-api",
+   "content_id": "cleared-table-bill-hesitation",
+   "core_human_moment": "They want to ask for the bill but keep stalling and rehearsing it instead.",
+   "degraded": false,
+   "emotional_primary": "hesitant",
+   "emotional_secondary": "awkward",
+   "format_id": "caption_list_title_v1",
+   "human_action": "sitting at cleared table, half-raising hand then lowering it, glancing toward waiter then looking away",
+   "humour": 0.5,
+   "intentional_contrast": null,
+   "literal_scene": "A person sits at a restaurant table after the plates have been cleared, in warm evening light, waiting without asking for the bill.",
+   "literalness": "literal",
+   "motion_intent": "almost still, only small glances, hand hesitation and phone checks",
+   "negative_visuals": [
+    "embedded captions",
+    "watermarks",
+    "split-screen",
+    "logos"
+   ],
+   "palette_intent": [
+    "warm evening light",
+    "muted neutrals"
+   ],
+   "rationale": "The cleared table is the whole joke, the waiting is the moment, so the footage stays on that still table while the music stays soft and low so the hesitation feels relatable, not heavy.",
+   "scene_entities": [
+    "empty plates",
+    "menu",
+    "restaurant"
+   ],
+   "schema_version": "1.0",
+   "setting": "restaurant dining room",
+   "tension": 0.6,
+   "text_safe_zone": "centre band 41-59% height, keep plates and faces clear behind text",
+   "time_of_day": "late evening",
+   "valence": -0.2,
+   "video_queries": [
+    "person at restaurant table with cleared plates",
+    "close view of empty plates on restaurant table evening",
+    "person glancing toward waiter in quiet restaurant"
+   ],
+   "visual_mood": [
+    "quiet",
+    "uneasy"
+   ],
+   "visual_profile_target": {
+    "luma": "105+-14",
+    "saturation": "14.2+-5"
+   },
+   "warmth": 0.4
+  },
+  "asset_selection": {
+   "audio": {
+    "artist": "SoLaTiDo",
+    "candidates": [
+     {
+      "artist": "Audiostock",
+      "distance": 0.5776,
+      "fresh": false,
+      "id": "6817193198436255745",
+      "score": 80,
+      "title": "Suspense, horror, piano and music box",
+      "video_count": 5300000
+     },
+     {
+      "artist": "Suspense Sound Lab",
+      "distance": 0.2902,
+      "fresh": true,
+      "id": "7646540498425874449",
+      "score": 84,
+      "title": "Dark Suspense",
+      "video_count": 49900
+     },
+     {
+      "artist": "SoLaTiDo",
+      "distance": 0.3564,
+      "fresh": true,
+      "id": "7146319288964483074",
+      "score": 100,
+      "title": "Suspenseful and tense orchestra(1318015)",
+      "video_count": 1100000
+     },
+     {
+      "artist": "soundridemusic",
+      "distance": 0.5243,
+      "fresh": true,
+      "id": "7389266689466779649",
+      "score": 84,
+      "title": "Dusk",
+      "video_count": 27400
+     }
+    ],
+    "distance": 0.3564,
+    "fresh": true,
+    "keywords_tried": [
+     {
+      "keyword": "suspense",
+      "rows": 5
+     }
+    ],
+    "rejected": [
+     {
+      "id": "7569799145982167056",
+      "why": "copyrighted, not commercial"
+     }
+    ],
+    "score": {
+     "dimensions": {
+      "freshness": {
+       "evidence": "fresh",
+       "points": 20
+      },
+      "loopable": {
+       "evidence": "144.2s vs 12.2s",
+       "points": 20
+      },
+      "trend": {
+       "evidence": "video_count 1100000",
+       "points": 60
+      }
+     },
+     "passes": true,
+     "total": 100
+    },
+    "stable_id": "7146319288964483074",
+    "title": "Suspenseful and tense orchestra(1318015)"
+   },
+   "pair": {
+    "dimensions": {
+     "legibility": {
+      "evidence": "text-band busyness None",
+      "points": 20
+     },
+     "sound": {
+      "evidence": "trend score",
+      "points": 15
+     },
+     "text_to_scene": {
+      "evidence": "look_fit from metadata",
+      "points": 16
+     }
+    },
+    "passes": false,
+    "rationale": "metaphor lane shot '' paired with 'Suspenseful and tense orchestra(1318015)' for caption_list_title_v1.",
+    "total": 51
+   },
+   "visual": {
+    "band_busy": 0.0461,
+    "candidates": [
+     {
+      "band_busy": 0.0461,
+      "height": 1280,
+      "pin_id": "633389135134767534",
+      "query": "moody restaurant table",
+      "query_lane": "metaphor",
+      "review_status": "accept",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words ['moody'] (+5); scene words ['for', 'the'] (+8)",
+         "points": 13
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 18.5s (need 12.2s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": true,
+       "review_status": "accept",
+       "total": 69,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [
+        {
+         "fraction_of_height": 0.091,
+         "rows": [
+          199,
+          257
+         ]
+        }
+       ],
+       "reason": "no persistent glyph-like band; uniform framing bands [(199, 257)]",
+       "text_suspected": false,
+       "uniform": [
+        [
+         199,
+         257
+        ]
+       ]
+      },
+      "width": 720
+     },
+     {
+      "band_busy": 0.1045,
+      "height": 1280,
+      "pin_id": "1090434128558535310",
+      "query": "restaurant table",
+      "query_lane": "metaphor",
+      "review_status": "accept",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words [] (+0); scene words ['the'] (+4)",
+         "points": 4
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 17.6s (need 12.2s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": true,
+       "review_status": "accept",
+       "total": 60,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [
+        {
+         "fraction_of_height": 0.272,
+         "rows": [
+          0,
+          174
+         ]
+        }
+       ],
+       "reason": "no persistent glyph-like band; uniform framing bands [(0, 174)]",
+       "text_suspected": false,
+       "uniform": [
+        [
+         0,
+         174
+        ]
+       ]
+      },
+      "width": 720
+     },
+     {
+      "band_busy": 0.0454,
+      "height": 1280,
+      "pin_id": "95349717106121891",
+      "query": "person at restaurant table with cleared",
+      "query_lane": "literal",
+      "review_status": "accept",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words [] (+0); scene words ['for'] (+4)",
+         "points": 4
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 36.1s (need 12.2s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": true,
+       "review_status": "accept",
+       "total": 60,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [],
+       "reason": "no persistent glyph-like band",
+       "text_suspected": false,
+       "uniform": []
+      },
+      "width": 720
+     },
+     {
+      "band_busy": 0.0758,
+      "height": 1280,
+      "pin_id": "1142929211683819148",
+      "query": "moody restaurant table",
+      "query_lane": "metaphor",
+      "review_status": "reject",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words [] (+0); scene words [] (+0)",
+         "points": 0
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 17.0s (need 12.2s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": false,
+       "review_status": "reject",
+       "total": 56,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [],
+       "reason": "no persistent glyph-like band",
+       "text_suspected": false,
+       "uniform": []
+      },
+      "width": 720
+     },
+     {
+      "band_busy": 0.0794,
+      "height": 1280,
+      "pin_id": "514677063693199299",
+      "query": "person at restaurant table with cleared",
+      "query_lane": "literal",
+      "review_status": "reject",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words [] (+0); scene words [] (+0)",
+         "points": 0
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 34.9s (need 12.2s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": false,
+       "review_status": "reject",
+       "total": 56,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [
+        {
+         "fraction_of_height": 0.092,
+         "rows": [
+          581,
+          640
+         ]
+        }
+       ],
+       "reason": "no persistent glyph-like band; uniform framing bands [(581, 640)]",
+       "text_suspected": false,
+       "uniform": [
+        [
+         581,
+         640
+        ]
+       ]
+      },
+      "width": 720
+     },
+     {
+      "band_busy": 0.0016,
+      "height": 1280,
+      "pin_id": "4603734431140687168",
+      "query": "person at restaurant table with cleared",
+      "query_lane": "literal",
+      "review_status": "reject",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words [] (+0); scene words [] (+0)",
+         "points": 0
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 26.9s (need 12.2s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": false,
+       "review_status": "reject",
+       "total": 56,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [
+        {
+         "fraction_of_height": 0.314,
+         "rows": [
+          0,
+          201
+         ]
+        },
+        {
+         "fraction_of_height": 0.347,
+         "rows": [
+          290,
+          512
+         ]
+        },
+        {
+         "fraction_of_height": 0.394,
+         "rows": [
+          0,
+          252
+         ]
+        }
+       ],
+       "reason": "no persistent glyph-like band; uniform framing bands [(0, 201), (290, 512)]",
+       "text_suspected": false,
+       "uniform": [
+        [
+         0,
+         201
+        ],
+        [
+         290,
+         512
+        ],
+        [
+         0,
+         252
+        ]
+       ]
+      },
+      "width": 720
+     },
+     {
+      "band_busy": 0.0002,
+      "height": 1280,
+      "pin_id": "624100460883696549",
+      "query": "close view of empty plates on",
+      "query_lane": "adjacent",
+      "review_status": "reject",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words [] (+0); scene words [] (+0)",
+         "points": 0
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 22.9s (need 12.2s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": false,
+       "review_status": "reject",
+       "total": 56,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [
+        {
+         "fraction_of_height": 0.272,
+         "rows": [
+          377,
+          551
+         ]
+        },
+        {
+         "fraction_of_height": 0.275,
+         "rows": [
+          373,
+          549
+         ]
+        },
+        {
+         "fraction_of_height": 0.278,
+         "rows": [
+          373,
+          551
+         ]
+        }
+       ],
+       "reason": "no persistent glyph-like band; uniform framing bands [(377, 551), (373, 549)]",
+       "text_suspected": false,
+       "uniform": [
+        [
+         377,
+         551
+        ],
+        [
+         373,
+         549
+        ],
+        [
+         373,
+         551
+        ]
+       ]
+      },
+      "width": 720
+     }
+    ],
+    "creator": "Quick saves",
+    "flags": [
+     "source domain: instagram.com"
+    ],
+    "lane_expansions": 0,
+    "motion": {
+     "cuts": 5,
+     "max_jump": 0.2832,
+     "motion": 0.2133,
+     "ok": true,
+     "samples": 8
+    },
+    "ocr": {
+     "by": "rapidocr",
+     "has_logo": null,
+     "has_text": false,
+     "reason": "0 detections, 0 strong, 0 repeated across frames",
+     "text_said": ""
+    },
+    "passes_minimum": true,
+    "pin_id": "633389135134767534",
+    "pin_url": "https://www.pinterest.com/pin/633389135134767534/",
+    "query": "moody restaurant table",
+    "query_lane": "metaphor",
+    "query_log": [
+     {
+      "kept": 25,
+      "lane": "metaphor",
+      "query": "moody restaurant table",
+      "returned": 25
+     },
+     {
+      "kept": 16,
+      "lane": "metaphor",
+      "query": "moody restaurant",
+      "returned": 25
+     },
+     {
+      "kept": 22,
+      "lane": "metaphor",
+      "query": "moody table",
+      "returned": 25
+     },
+     {
+      "kept": 22,
+      "lane": "metaphor",
+      "query": "restaurant table",
+      "returned": 25
+     },
+     {
+      "kept": 16,
+      "lane": "adjacent",
+      "query": "close view of empty plates on",
+      "returned": 16
+     },
+     {
+      "kept": 23,
+      "lane": "literal",
+      "query": "person at restaurant table with cleared",
+      "returned": 25
+     }
+    ],
+    "rejected": [
+     {
+      "id": "35325178325926732",
+      "why": "on-screen text: 'Hallween; allowveen; lloween; tablescape'"
+     },
+     {
+      "id": "1101552390120018557",
+      "why": "on-screen text: 'DEATH IS ONLY THE BEGINNING; FSWORDS; KIL; TAROT; '"
+     },
+     {
+      "id": "28499410137343809",
+      "why": "on-screen text: 'CasaVeha; CasaWeba; CasaWelha; \u4e09; \u5ddd'"
+     },
+     {
+      "id": "60869032461218976",
+      "why": "on-screen text: 'Duck Feast $58pp; Ultimate; all the tasty; because'"
+     },
+     {
+      "id": "126171227055696109",
+      "why": "on-screen text: 'T'"
+     },
+     {
+      "id": "1029002214844568254",
+      "why": "on-screen text: 'CANGGU; GYUKA; GYUKATSU; GYUKATSU.IZAK; SHICHIRIN'"
+     },
+     {
+      "id": "575616396136737905",
+      "why": "on-screen text: '\u4eca\u53f0\u53f0'"
+     },
+     {
+      "id": "12384967722258947",
+      "why": "unusable crop 656x1232"
+     },
+     {
+      "id": "855332154256381355",
+      "why": "too short 10.58s for 12.2s"
+     },
+     {
+      "id": "148267012728022024",
+      "why": "on-screen text: 'Cicofa; Kicofa; Stepobernls; V; arshmel/or'"
+     },
+     {
+      "id": "1105633777365192618",
+      "lane": "adjacent",
+      "query": "close view of empty plates on",
+      "why": "advertising call-to-action: 'link in bio'"
+     },
+     {
+      "id": "680817668695525037",
+      "lane": "metaphor",
+      "query": "moody table",
+      "why": "commerce/affiliate domain: 'linktr.ee'"
+     },
+     {
+      "id": "427208714672056809",
+      "why": "on-screen text: 'DTI; \u5982'"
+     },
+     {
+      "id": "497788565083785308",
+      "why": "unusable crop 720x540"
+     },
+     {
+      "id": "1102537552560693631",
+      "lane": "metaphor",
+      "query": "restaurant table",
+      "why": "advertising call-to-action: 'link in bio'"
+     },
+     {
+      "id": "772085929917945042",
+      "why": "on-screen text: 'Foply; TA; uer; \u4e00; \u4f20'"
+     },
+     {
+      "id": "863776403565765515",
+      "why": "too short 5.63s for 12.2s"
+     },
+     {
+      "id": "812125745321202485",
+      "why": "unusable crop 240x240"
+     },
+     {
+      "id": "3799980930640046",
+      "why": "too short 9.59s for 12.2s"
+     },
+     {
+      "id": "132152570311794184",
+      "why": "too short 5.9s for 12.2s"
+     },
+     {
+      "id": "970948000933903482",
+      "lane": "metaphor",
+      "query": "moody restaurant",
+      "why": "commerce/affiliate domain: 'amazon.com'"
+     },
+     {
+      "id": "407927678764901468",
+      "why": "too short 6.93s for 12.2s"
+     },
+     {
+      "id": "621144973637036936",
+      "why": "too short 8.8s for 12.2s"
+     },
+     {
+      "id": "9499849210150941",
+      "why": "on-screen text: 'LRUEYSCORE; Transforming my desk into a; cozy Nove'"
+     },
+     {
+      "id": "987273549557002064",
+      "why": "on-screen text: 'WOODBENDER'"
+     },
+     {
+      "id": "1026328202598519040",
+      "why": "too short 9.88s for 12.2s"
+     },
+     {
+      "id": "601371356533979859",
+      "why": "on-screen text: 'This is your sign to; This is your sign to.; This '"
+     },
+     {
+      "id": "595601119504853749",
+      "why": "unusable crop 576x1024"
+     },
+     {
+      "id": "5136987068770563",
+      "why": "unusable crop 234x416"
+     },
+     {
+      "id": "444941638198645254",
+      "why": "on-screen text: 'AMAN; I hope guests will enjoy.; NVWV; This is cru'"
+     },
+     {
+      "id": "655766395787062781",
+      "why": "on-screen text: 'A; B; DO'"
+     },
+     {
+      "id": "269090146477702320",
+      "lane": "adjacent",
+      "query": "close view of empty plates on",
+      "why": "stock/repost source: 'template'"
+     },
+     {
+      "id": "868842953092138544",
+      "why": "too short 11.07s for 12.2s"
+     },
+     {
+      "id": "114208540547213375",
+      "why": "on-screen text: '\u798f'"
+     },
+     {
+      "id": "1110841064357195852",
+      "why": "too short 6.17s for 12.2s"
+     },
+     {
+      "id": "7599893117019918",
+      "why": "on-screen text: 'BS; \u53e3'"
+     },
+     {
+      "id": "834925218459949435",
+      "why": "on-screen text: 'R; \u7535\u7f51'"
+     },
+     {
+      "id": "291889619620364198",
+      "why": "on-screen text: 'candle- litwedding reception; candle-lilweddingrec'"
+     },
+     {
+      "id": "1149332767413648349",
+      "why": "too short 8.8s for 12.2s"
+     },
+     {
+      "id": "713187291034256215",
+      "why": "on-screen text: '18920; tabl; \u9762'"
+     }
+    ],
+    "review_status": "accept",
+    "score": {
+     "blockers": [],
+     "dimensions": {
+      "freshness": {
+       "evidence": "fresh",
+       "points": 10
+      },
+      "look_fit": {
+       "evidence": "look words ['moody'] (+5); scene words ['for', 'the'] (+8)",
+       "points": 13
+      },
+      "no_on_screen_text": {
+       "evidence": "OCR: no on-screen text or logo",
+       "points": 30
+      },
+      "technical": {
+       "evidence": "720x1280, 18.5s (need 12.2s)",
+       "points": 16
+      }
+     },
+     "minimum": 60,
+     "passes": true,
+     "review_status": "accept",
+     "total": 69,
+     "unknown_dimensions": []
+    },
+    "stretch_pick": false,
+    "text": {
+     "bands": [],
+     "framing": [
+      {
+       "fraction_of_height": 0.091,
+       "rows": [
+        199,
+        257
+       ]
+      }
+     ],
+     "reason": "no persistent glyph-like band; uniform framing bands [(199, 257)]",
+     "text_suspected": false,
+     "uniform": [
+      [
+       199,
+       257
+      ]
+     ]
+    },
+    "title": ""
+   }
+  },
+  "audio": {
+   "bytes": 2352212,
+   "creator": null,
+   "path": "/home/runner/work/_temp/beast-scratch/20261204T173000Z-5073d7/assets/track_7146319288964483074.m4a",
+   "pin_url": null,
+   "sha256": "d65752bbd9533cddd5d09e3f37acaba7ac43fecacdf86dd82f23a5d81fe5d5a6",
+   "source": "audi0-scraper:/v1/trending",
+   "stable_id": "7146319288964483074",
+   "usage_clearance": "unknown"
+  },
+  "audio_features": {
+   "band_energy_pct": {
+    "bass": 45.4,
+    "high": 0.1,
+    "mid": 54.5
+   },
+   "duration_s": 144.15,
+   "file": "track_7146319288964483074.m4a",
+   "key_estimate": "C minor",
+   "loudness_curve_db": [
+    -23.1,
+    -21.1,
+    -22.2
+   ],
+   "onset_density_per_s": 3.75,
+   "peak_db": -3.2,
+   "rms_db": -22.0,
+   "spectral_centroid_hz": 983.7,
+   "tempo_bpm": 112.3,
+   "zero_crossing_rate": 0.0443
+  },
+  "background": {
+   "bytes": 2078348,
+   "creator": "Quick saves",
+   "path": "/home/runner/work/_temp/beast-scratch/20261204T173000Z-5073d7/assets/cand_0_0.mp4",
+   "pin_url": "https://www.pinterest.com/pin/633389135134767534/",
+   "sha256": "652a5562f43baa9af6950e7be5e65bc076d7d6de31788be62f6f8a331b0cd563",
+   "source": "pinterest",
+   "stable_id": "633389135134767534",
+   "usage_clearance": "unknown"
+  },
+  "content": {
+   "attempts": 2,
+   "audience_moment": {
+    "audience_cluster": "asking and needing help",
+    "emotional_tension": "you want to be polite and you also want to leave, and waiting quietly starts to feel like the only polite option",
+    "observable_behaviour": "half-raising a hand, then dropping it back to the menu, glancing toward the waiter then looking away",
+    "private_worry": "that asking will look impatient or rude",
+    "situation": "At a restaurant table for two, 8:40pm, plates cleared and you want the bill"
+   },
+   "card_compiled_by": "llm:meta-api",
+   "card_degraded": false,
+   "critic": {
+    "caption_value": 4,
+    "critical_min": 4.0,
+    "distinctiveness": 4,
+    "emotional_truth_dignity": 4,
+    "evidence": "\u201cHalf-raise your hand, then lower it\u201d; \u201cGlance at waiter, then look away\u201d; \u201cAsking is part of the meal, not an interruption of it.\u201d",
+    "format_fit": 5,
+    "hard_fail": null,
+    "natural_voice": 4,
+    "passed": true,
+    "product_trust": 3,
+    "recognition_authenticity": 4,
+    "rewrite_notes": "The caption captures the gestures but barely names the private worry: that asking will seem impatient or rude. Add that tension to make the payoff feel more earned.",
+    "scene_specificity": 4,
+    "sendability_who": "Someone who hesitates to ask for the bill would send it to the friend they were dining with, who waited alongside them.",
+    "shareability": 3,
+    "supporting_min": 3.0
+   },
+   "ladder": [
+    {
+     "attempt": 1,
+     "level": 0,
+     "why": [
+      "anchor=False",
+      "private=True",
+      "turn=True",
+      "no concrete scene anchor"
+     ]
+    },
+    {
+     "attempt": 2,
+     "level": 4,
+     "why": [
+      "anchor=True",
+      "private=True",
+      "turn=True"
+     ]
+    }
+   ],
+   "topic_id": "cleared-table-bill-hesitation"
+  },
+  "delivery": {
+   "at": "2026-12-04T17:46:41Z",
+   "channel": "telegram",
+   "ok": true
+  },
+  "drift": {
+   "sat_delta": -7.68,
+   "yavg_delta": -5.2
+  },
+  "format_id": "caption_list_title_v1",
+  "grade": {
+   "applied": false,
+   "brightness": 1.0,
+   "raw": {
+    "sat": 7.67,
+    "yavg": 90.0
+   },
+   "saturate": 1.0,
+   "why": "no colour grading"
+  },
+  "measured": {
+   "sat": 6.52,
+   "yavg": 99.8
+  },
+  "output": {
+   "bytes": 8558193,
+   "duration_s": 12.0,
+   "path": "/home/runner/work/beast-engine/beast-engine/outputs/previews/caption_list_title_v1-live-20261204T173000Z-5073d7.mp4",
+   "sha256": "88d831b0d6f87213c5c503fa9f8aa2137d3d19d0712b8c11c4a0917b6ac81207"
+  },
+  "payload": {
+   "_schema_version": "1.0",
+   "audio": {
+    "rights": "preview_only",
+    "source": "audi0-scraper:/v1/trending",
+    "stable_id": "7146319288964483074",
+    "title": "Suspenseful and tense orchestra(1318015)"
+   },
+   "background_query": "person sitting at restaurant table with cleared plates evening",
+   "caption": "8 things you do instead of asking for the bill at a cleared table:\n1. Rehearse 'bill when you get a sec'\n2. Half-raise your hand, then lower it\n3. Glance at waiter, then look away\n4. Study the cleared plates again\n5. Smile at the menu like reading\n6. Check phone to look busy\n7. Whisper to friend, 'should we ask?'\n8. Replay the pause at home later",
+   "closing": "Asking is part of the meal, not an interruption of it.",
+   "director": {
+    "audio": {
+     "director_vendor": "meta-api",
+     "sonic_analysis": "A tight, looping, held-breath rhythm with a soft build that never quite resolves, letting each small hesitation land as its own beat.",
+     "tiktok_query": "suspense",
+     "tiktok_search_query": "suspense"
+    },
+    "visual": {
+     "director_vendor": "meta-api",
+     "pinterest_query": "moody restaurant table",
+     "pinterest_search_query": "moody restaurant table",
+     "semantic_analysis": "A lingering, softly lit restaurant table with cleared plates, held in the quiet in-between moment before anyone moves."
+    }
+   },
+   "headline": "8 things you do instead of asking for the bill at a cleared table",
+   "list_items": [
+    "Rehearse 'bill when you get a sec'",
+    "Half-raise your hand, then lower it",
+    "Glance at waiter, then look away",
+    "Study the cleared plates again",
+    "Smile at the menu like reading",
+    "Check phone to look busy",
+    "Whisper to friend, 'should we ask?'",
+    "Replay the pause at home later"
+   ],
+   "provenance": {
+    "creator": "Quick saves",
+    "pin_id": "633389135134767534",
+    "pin_url": "https://www.pinterest.com/pin/633389135134767534/",
+    "source": "pinterest",
+    "usage_clearance": "unknown"
+   },
+   "text_style": {
+    "fill": "#E0D29B",
+    "stroke_px": 2,
+    "why": "dark footage (luma 90 < 92): warm yellow"
+   },
+   "titleLines": [
+    "8 things you do",
+    "instead of asking",
+    "for the bill at a",
+    "cleared table"
+   ],
+   "topic_id": "cleared-table-bill-hesitation"
+  },
+  "qa": {
+   "attempts": 1,
+   "band_ok": false,
+   "drift": {
+    "sat_delta": -7.68,
+    "yavg_delta": -5.2
+   },
+   "duration_s": 12.0,
+   "gate": {
+    "audio": true,
+    "audio_channels": 2,
+    "audio_codec": "aac",
+    "codec": "h264",
+    "decode_ok": true,
+    "decode_stderr": "",
+    "duration_bounds": [
+     11.6,
+     12.8
+    ],
+    "duration_s": 12.0,
+    "failures": [],
+    "file": "/home/runner/work/_temp/beast-scratch/20261204T173000Z-5073d7/caption_list_title_v1-live-20261204T173000Z-5073d7.mp4",
+    "fps": 30.0,
+    "fps_raw": "30/1",
+    "height": 1920,
+    "moov_head": true,
+    "ok": true,
+    "pix_fmt": "yuv420p",
+    "probe_error": null,
+    "sar": "1:1",
+    "size_bytes": 8558193,
+    "width": 1080
+   },
+   "gate_ok": true,
+   "measured": {
+    "sat": 6.52,
+    "yavg": 99.8
+   },
+   "ok": false,
+   "targets": {
+    "sat": 14.2,
+    "sat_tol": 5.0,
+    "yavg": 105.0,
+    "yavg_tol": 14.0
+   },
+   "text_frame0": {
+    "band": [
+     0.22,
+     0.58
+    ],
+    "bright_fraction": 0.1804,
+    "ok": true,
+    "threshold": 190
+   }
+  },
+  "qa_ok": false,
+  "render": {
+   "quality": "delivery",
+   "seconds": 52.4
+  },
+  "rendered_at": "2026-12-04T17:46:36Z",
+  "run_id": "20261204T173000Z-5073d7",
+  "schema_version": "1.0",
+  "stages": {
+   "asset_intent": {
+    "compiled_by": "llm:meta-api",
+    "core_human_moment": "They want to ask for the bill but keep stalling and rehearsing it instead.",
+    "degraded": false,
+    "ok": true,
+    "queries": [
+     "person at restaurant table with cleared",
+     "close view of empty plates on"
+    ]
+   },
+   "audio": {
+    "clearance": "unknown",
+    "distance": 0.3564,
+    "keywords": [
+     {
+      "keyword": "suspense",
+      "rows": 5
+     }
+    ],
+    "ok": true,
+    "score": 100,
+    "stable_id": "7146319288964483074",
+    "title": "Suspenseful and tense orchestra(1318015)"
+   },
+   "audio_validation": {
+    "has_audio": true,
+    "ok": true,
+    "track_distance": 0.3564
+   },
+   "content": {
+    "attempts": 2,
+    "card": "llm:meta-api",
+    "card_degraded": false,
+    "critic": {
+     "caption_value": 4,
+     "distinctiveness": 4,
+     "emotional_truth_dignity": 4,
+     "format_fit": 5,
+     "hard_fail": null,
+     "natural_voice": 4,
+     "product_trust": 3,
+     "recognition_authenticity": 4,
+     "scene_specificity": 4,
+     "shareability": 3
+    },
+    "ladder": 4,
+    "ok": true,
+    "topic_id": "cleared-table-bill-hesitation"
+   },
+   "delivery": {
+    "delivered": true,
+    "ok": true
+   },
+   "director_audio": {
+    "ok": true,
+    "query": "suspense",
+    "vendor": "meta-api",
+    "why": "A tight, looping, held-breath rhythm with a soft build that never quite resolves, letting each small hesitation land as its own beat."
+   },
+   "director_visual": {
+    "ok": true,
+    "query": "moody restaurant table",
+    "vendor": "meta-api",
+    "why": null
+   },
+   "format_selection": {
+    "format_id": "caption_list_title_v1",
+    "ok": true,
+    "requested": "auto"
+   },
+   "manifest": {
+    "final_path": "/home/runner/work/beast-engine/beast-engine/outputs/previews/caption_list_title_v1-live-20261204T173000Z-5073d7.mp4",
+    "ok": true,
+    "path": "/home/runner/work/beast-engine/beast-engine/data/template_manifest.json",
+    "persisted": true
+   },
+   "pair_fit": {
+    "advisory": true,
+    "ok": true,
+    "passes": false,
+    "rationale": "metaphor lane shot '' paired with 'Suspenseful and tense orchestra(1318015)' for caption_list_title_v1.",
+    "score": 51
+   },
+   "pinterest": {
+    "candidates": 7,
+    "hls": false,
+    "lane": "metaphor",
+    "metrics": {
+     "sat": 7.67,
+     "yavg": 90.0
+    },
+    "ok": true,
+    "passes_minimum": true,
+    "pin_id": "633389135134767534",
+    "query": "moody restaurant table",
+    "review_status": "accept",
+    "score": 69,
+    "size": "720x1280",
+    "stretch_pick": false,
+    "text_suspected": false,
+    "title": ""
+   },
+   "render": {
+    "attempts": 1,
+    "corrections": false,
+    "ok": true,
+    "seconds": 52.4
+   },
+   "structural_qa": {
+    "gate": {
+     "audio": true,
+     "audio_channels": 2,
+     "audio_codec": "aac",
+     "codec": "h264",
+     "decode_ok": true,
+     "decode_stderr": "",
+     "duration_bounds": [
+      11.6,
+      12.8
+     ],
+     "duration_s": 12.0,
+     "failures": [],
+     "file": "/home/runner/work/_temp/beast-scratch/20261204T173000Z-5073d7/caption_list_title_v1-live-20261204T173000Z-5073d7.mp4",
+     "fps": 30.0,
+     "fps_raw": "30/1",
+     "height": 1920,
+     "moov_head": true,
+     "ok": true,
+     "pix_fmt": "yuv420p",
+     "probe_error": null,
+     "sar": "1:1",
+     "size_bytes": 8558193,
+     "width": 1080
+    },
+    "ok": true
+   },
+   "text_style": {
+    "fill": "#E0D29B",
+    "ok": true,
+    "stroke_px": 2,
+    "why": "dark footage (luma 90 < 92): warm yellow"
+   },
+   "visual_qa": {
+    "advisory": true,
+    "band_ok": false,
+    "drift": {
+     "sat_delta": -7.68,
+     "yavg_delta": -5.2
+    },
+    "measured": {
+     "sat": 6.52,
+     "yavg": 99.8
+    },
+    "ok": true,
+    "text_frame0": {
+     "band": [
+      0.22,
+      0.58
+     ],
+     "bright_fraction": 0.1804,
+     "ok": true,
+     "threshold": 190
+    }
+   }
+  },
+  "status": "rendered",
+  "template": {
+   "dir": "templates/caption_list_title_v1",
+   "sha256": "e5ed8d764675dde569328de127981ac904b49e975204749ff8045ca9e356a9c7"
+  },
+  "topic_id": "cleared-table-bill-hesitation"
  }
 ]

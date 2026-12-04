@@ -112,6 +112,14 @@
    "status": "delivered",
    "used_by": "20261115T213430Z-c27636"
   },
+  "7146319288964483074": {
+   "first_seen_at": "2026-12-04T17:45:40Z",
+   "last_used_at": "2026-12-04T17:46:41Z",
+   "review_status": "pending",
+   "sha256": "d65752bbd9533cddd5d09e3f37acaba7ac43fecacdf86dd82f23a5d81fe5d5a6",
+   "status": "delivered",
+   "used_by": "20261204T173000Z-5073d7"
+  },
   "7192031803832551425": {
    "first_seen_at": "2026-11-13T16:56:06Z",
    "last_used_at": "2026-11-13T16:56:54Z",
@@ -266,7 +274,7 @@
   }
  },
  "reservations": {},
- "updated_at": "2026-11-25T19:07:17Z",
+ "updated_at": "2026-12-04T17:46:41Z",
  "version": 1,
  "visual": {
   "pin:1028861477392867239": {
@@ -488,6 +496,17 @@
    "sha256": "474e2fc7c2d0292ed8f0eea10d3c51b26e63559f4bb7a2f7d4449229022d33cf",
    "status": "delivered",
    "used_by": "20261112T105014Z-df9eae"
+  },
+  "pin:633389135134767534": {
+   "first_seen_at": "2026-12-04T17:44:58Z",
+   "lane": "metaphor",
+   "last_used_at": "2026-12-04T17:46:41Z",
+   "pin_id": "633389135134767534",
+   "query": "moody restaurant table",
+   "review_status": "accept",
+   "sha256": "652a5562f43baa9af6950e7be5e65bc076d7d6de31788be62f6f8a331b0cd563",
+   "status": "delivered",
+   "used_by": "20261204T173000Z-5073d7"
   },
   "pin:639581584573604016": {
    "first_seen_at": "2026-11-12T12:33:35Z",
