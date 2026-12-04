@@ -64,6 +64,14 @@
    "status": "delivered",
    "used_by": "20261121T162835Z-c0f97c"
   },
+  "6974451099088455681": {
+   "first_seen_at": "2026-12-04T23:59:02Z",
+   "last_used_at": "2026-12-04T23:59:45Z",
+   "review_status": "pending",
+   "sha256": "00c22a83470239aa6f22d2ad19204bcea90497290b9108212367b70b2492b4ec",
+   "status": "delivered",
+   "used_by": "20261204T234337Z-243f1a"
+  },
   "6982541212746008578": {
    "first_seen_at": "2026-11-12T12:34:10Z",
    "last_used_at": null,
@@ -274,7 +282,7 @@
   }
  },
  "reservations": {},
- "updated_at": "2026-12-04T17:46:41Z",
+ "updated_at": "2026-12-04T23:59:45Z",
  "version": 1,
  "visual": {
   "pin:1028861477392867239": {
@@ -518,6 +526,17 @@
    "sha256": "0e85293979848ff9dfd8ea7045fd7344092d06bd771eb2439149ee2efad32fc4",
    "status": "released",
    "used_by": null
+  },
+  "pin:647181408971527959": {
+   "first_seen_at": "2026-12-04T23:58:21Z",
+   "lane": "literal",
+   "last_used_at": "2026-12-04T23:59:45Z",
+   "pin_id": "647181408971527959",
+   "query": "hand holding milk carton in",
+   "review_status": "accept",
+   "sha256": "26c19ba4c9208ab4f11b82247acf7c853cd262fe54edbe08de3f10e6cd90d75d",
+   "status": "delivered",
+   "used_by": "20261204T234337Z-243f1a"
   },
   "pin:657525614376081936": {
    "first_seen_at": "2026-11-14T15:34:07Z",

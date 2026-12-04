@@ -50973,5 +50973,983 @@
    "sha256": "e5ed8d764675dde569328de127981ac904b49e975204749ff8045ca9e356a9c7"
   },
   "topic_id": "cleared-table-bill-hesitation"
+ },
+ {
+  "asset_intent": {
+   "arousal": 0.2,
+   "audio_intent": {
+    "arousal": 0.2,
+    "avoid": [
+     "upbeat dance beat",
+     "dramatic string swell",
+     "loud comedy sting",
+     "sad melancholic piano",
+     "fast trending sound"
+    ],
+    "emotional_role": "hold a quiet pause so wanting to stay feels tender, not rushed",
+    "energy": 0.2,
+    "instrumentation": [
+     "soft piano",
+     "ambient pad"
+    ],
+    "rhythmic_density": "sparse",
+    "tempo_preference": "slow",
+    "texture": [
+     "soft",
+     "hazy",
+     "warm"
+    ],
+    "trend_hashtags": [
+     "#quietmoments",
+     "#softthoughts"
+    ],
+    "trend_keywords": [
+     "soft piano loop",
+     "quiet lo-fi background"
+    ],
+    "valence": 0.3,
+    "vocal_policy": "instrumental_preferred"
+   },
+   "camera_perspective": "pov",
+   "compiled_at": "2026-12-04T23:50:49Z",
+   "compiled_by": "llm:meta-api",
+   "content_id": "supermarket-aisle-exit-plan",
+   "core_human_moment": "She is standing in a supermarket aisle holding milk, mentally rehearsing how to leave while actually wanting to stay longer and keep listening.",
+   "degraded": false,
+   "emotional_primary": "longing",
+   "emotional_secondary": "awkward",
+   "format_id": "social_moment_loop_v1",
+   "human_action": "holding a milk carton beside a trolley while listening",
+   "humour": 0.3,
+   "intentional_contrast": null,
+   "literal_scene": "POV looking down a supermarket aisle, one hand holding a milk carton beside a shopping trolley with a wonky wheel, paused mid-conversation.",
+   "literalness": "literal",
+   "motion_intent": "gentle slow drift forward with slight trolley wobble, almost still",
+   "negative_visuals": [
+    "embedded captions",
+    "watermarks",
+    "split-screen",
+    "logos"
+   ],
+   "palette_intent": [
+    "cool fluorescent white",
+    "muted grey"
+   ],
+   "rationale": "The trolley, milk and aisle keep the moment ordinary and believable, while slow warm sound lets planning an exit while wanting to stay land as affection rather than panic.",
+   "scene_entities": [
+    "milk carton",
+    "shopping trolley",
+    "supermarket aisle"
+   ],
+   "schema_version": "1.0",
+   "setting": "supermarket aisle",
+   "tension": 0.5,
+   "text_safe_zone": "centre 30-61% over plain aisle background",
+   "time_of_day": "indeterminate",
+   "valence": 0.3,
+   "video_queries": [
+    "supermarket aisle shopping trolley wonky wheel",
+    "hand holding milk carton in supermarket aisle",
+    "slow trolley rolling down quiet supermarket aisle"
+   ],
+   "visual_mood": [
+    "quiet",
+    "lived-in"
+   ],
+   "visual_profile_target": {
+    "luma": "78.6+-20",
+    "saturation": "8.34+-4"
+   },
+   "warmth": 0.7
+  },
+  "asset_selection": {
+   "audio": {
+    "artist": "Lyrebirds music",
+    "candidates": [
+     {
+      "artist": "808toofly",
+      "distance": 0.2868,
+      "fresh": false,
+      "id": "7226365708959123458",
+      "score": 72,
+      "title": "die4you (melody only)",
+      "video_count": 110200
+     },
+     {
+      "artist": "TheMachinistBeats",
+      "distance": 0.465,
+      "fresh": true,
+      "id": "7429837346730035201",
+      "score": 92,
+      "title": "Study Routine (Lofi)",
+      "video_count": 123100
+     },
+     {
+      "artist": "J.Folk",
+      "distance": 0.2865,
+      "fresh": true,
+      "id": "7229802620331083777",
+      "score": 64,
+      "title": "Longest Wait",
+      "video_count": 67
+     },
+     {
+      "artist": "Noven",
+      "distance": 0.8734,
+      "fresh": true,
+      "id": "7690488798061561857",
+      "score": 64,
+      "title": "Magical",
+      "video_count": 1674
+     },
+     {
+      "artist": "Lyrebirds music",
+      "distance": 0.5274,
+      "fresh": true,
+      "id": "6974451099088455681",
+      "score": 100,
+      "title": "Classic classical gymnopedie solo piano(1034554)",
+      "video_count": 1500000
+     }
+    ],
+    "distance": 0.5274,
+    "fresh": true,
+    "keywords_tried": [
+     {
+      "keyword": "lofi",
+      "rows": 5
+     }
+    ],
+    "rejected": [],
+    "score": {
+     "dimensions": {
+      "freshness": {
+       "evidence": "fresh",
+       "points": 20
+      },
+      "loopable": {
+       "evidence": "215.7s vs 7.0s",
+       "points": 20
+      },
+      "trend": {
+       "evidence": "video_count 1500000",
+       "points": 60
+      }
+     },
+     "passes": true,
+     "total": 100
+    },
+    "stable_id": "6974451099088455681",
+    "title": "Classic classical gymnopedie solo piano(1034554)"
+   },
+   "pair": {
+    "dimensions": {
+     "legibility": {
+      "evidence": "text-band busyness None",
+      "points": 20
+     },
+     "sound": {
+      "evidence": "trend score",
+      "points": 15
+     },
+     "text_to_scene": {
+      "evidence": "look_fit from metadata",
+      "points": 6
+     }
+    },
+    "passes": false,
+    "rationale": "literal lane shot 'Outstanding Storage Box Ideas You Can Make in a Fe' paired with 'Classic classical gymnopedie solo piano(' for social_moment_loop_v1.",
+    "total": 41
+   },
+   "visual": {
+    "band_busy": 0.0179,
+    "candidates": [
+     {
+      "band_busy": 0.0179,
+      "height": 1280,
+      "pin_id": "647181408971527959",
+      "query": "hand holding milk carton in",
+      "query_lane": "literal",
+      "review_status": "accept",
+      "score": {
+       "blockers": [],
+       "dimensions": {
+        "freshness": {
+         "evidence": "fresh",
+         "points": 10
+        },
+        "look_fit": {
+         "evidence": "look words ['simple'] (+5); scene words [] (+0)",
+         "points": 5
+        },
+        "no_on_screen_text": {
+         "evidence": "OCR: no on-screen text or logo",
+         "points": 30
+        },
+        "technical": {
+         "evidence": "720x1280, 34.1s (need 7.0s)",
+         "points": 16
+        }
+       },
+       "minimum": 60,
+       "passes": true,
+       "review_status": "accept",
+       "total": 61,
+       "unknown_dimensions": []
+      },
+      "stretch_pick": false,
+      "text": {
+       "bands": [],
+       "framing": [
+        {
+         "fraction_of_height": 0.183,
+         "rows": [
+          6,
+          123
+         ]
+        },
+        {
+         "fraction_of_height": 0.192,
+         "rows": [
+          0,
+          123
+         ]
+        },
+        {
+         "fraction_of_height": 0.142,
+         "rows": [
+          90,
+          181
+         ]
+        }
+       ],
+       "reason": "no persistent glyph-like band; uniform framing bands [(6, 123), (0, 123)]",
+       "text_suspected": false,
+       "uniform": [
+        [
+         6,
+         123
+        ],
+        [
+         0,
+         123
+        ],
+        [
+         90,
+         181
+        ]
+       ]
+      },
+      "width": 720
+     }
+    ],
+    "creator": "pre-school ideas\u200d",
+    "flags": [],
+    "lane_expansions": 1,
+    "motion": {
+     "cuts": 0,
+     "max_jump": 0.1227,
+     "motion": 0.093,
+     "ok": true,
+     "samples": 8
+    },
+    "ocr": {
+     "by": "rapidocr",
+     "has_logo": null,
+     "has_text": false,
+     "reason": "0 detections, 0 strong, 0 repeated across frames",
+     "text_said": ""
+    },
+    "passes_minimum": true,
+    "pin_id": "647181408971527959",
+    "pin_url": "https://www.pinterest.com/pin/647181408971527959/",
+    "query": "hand holding milk carton in",
+    "query_lane": "literal",
+    "query_log": [
+     {
+      "lane": "metaphor",
+      "query": "supermarket aisle aesthetic",
+      "why": "banned mood slogan"
+     },
+     {
+      "kept": 24,
+      "lane": "metaphor",
+      "query": "supermarket aisle",
+      "returned": 24
+     },
+     {
+      "lane": "metaphor",
+      "query": "supermarket aesthetic",
+      "why": "banned mood slogan"
+     },
+     {
+      "lane": "metaphor",
+      "query": "aisle aesthetic",
+      "why": "banned mood slogan"
+     },
+     {
+      "kept": 3,
+      "lane": "literal",
+      "query": "hand holding milk carton in supermarket",
+      "returned": 3
+     },
+     {
+      "kept": 25,
+      "lane": "literal",
+      "query": "hand holding milk carton in",
+      "returned": 25
+     }
+    ],
+    "rejected": [
+     {
+      "id": "767371224016915470",
+      "lane": "metaphor",
+      "query": "supermarket aisle",
+      "why": "stock/repost source: 'Stock video'"
+     },
+     {
+      "id": "1019080221967715709",
+      "why": "on-screen text: '$0.15a; Aiwain; Broke; Bronre; COOKIES'"
+     },
+     {
+      "id": "1069534611516155403",
+      "why": "too short 4.5s for 7.0s"
+     },
+     {
+      "id": "714383559635843672",
+      "why": "unusable crop 234x416"
+     },
+     {
+      "id": "1065523593077749248",
+      "why": "unusable crop 1280x720"
+     },
+     {
+      "id": "1065523593077812711",
+      "why": "unusable crop 1278x674"
+     },
+     {
+      "id": "396598310958214185",
+      "why": "on-screen text: '$149; $250OFF; $y49; &get s5olfyournext purchase o'"
+     },
+     {
+      "id": "1102748658804119127",
+      "why": "on-screen text: 'A; M; il'"
+     },
+     {
+      "id": "703335666829511231",
+      "why": "on-screen text: 'M; PR; TO; WELCOME'"
+     },
+     {
+      "id": "1116189088931038872",
+      "why": "on-screen text: '-; CHE; E; Sometimes the future; is hidden in the '"
+     },
+     {
+      "id": "1151232723478779665",
+      "why": "used inside the no-repeat window"
+     },
+     {
+      "id": "312366924172301955",
+      "why": "unusable crop 234x416"
+     },
+     {
+      "id": "914090055600317795",
+      "why": "unusable crop 480x852"
+     },
+     {
+      "id": "947304102889223427",
+      "why": "on-screen text: 'RASPBERRY; insulyn; ulwslner'"
+     },
+     {
+      "id": "1019080221967458194",
+      "why": "on-screen text: '100; Amul; CALCIUM; CHANA; DA'"
+     },
+     {
+      "id": "864831934705480928",
+      "why": "on-screen text: '22g de PR; 315; COFFEE; COLITO; MILY CARE'"
+     },
+     {
+      "id": "626422629441405228",
+      "why": "on-screen text: 'I; K'"
+     },
+     {
+      "id": "1000713979717440824",
+      "why": "on-screen text: '$49; .9Z; 26+; 261; 948'"
+     },
+     {
+      "id": "839006605581815333",
+      "why": "on-screen text: '-278,; 128; 198; 198.; 228'"
+     },
+     {
+      "id": "895794182147468775",
+      "why": "on-screen text: '$; *; -ma; 12plezas; AYSIVEGI'"
+     },
+     {
+      "id": "1149262398688104958",
+      "why": "unusable crop 360x640"
+     },
+     {
+      "id": "1019080221963409535",
+      "why": "on-screen text: '$0.15a; Aiwain; Broke; Bronre; COOKIES'"
+     },
+     {
+      "id": "120752833751597673",
+      "why": "on-screen text: '2KF; ETRO; Par; TVHKT'"
+     },
+     {
+      "id": "118008452732399136",
+      "why": "on-screen text: 'Balance; Balancey; Befance; DAIR; DAIRY'"
+     },
+     {
+      "id": "870602171713393846",
+      "why": "too short 5.67s for 7.0s"
+     },
+     {
+      "id": "46091596179650946",
+      "why": "unusable crop 234x416"
+     },
+     {
+      "id": "977070081650460928",
+      "why": "unusable crop 576x1024"
+     },
+     {
+      "id": "791366965820087205",
+      "why": "on-screen text: 'AND PACKAGING; ANDP; CARTON; DESIGN; EXCLUSVE'"
+     },
+     {
+      "id": "211174977652022",
+      "why": "on-screen text: '250,000; 250.090; DEVOTIONS; I made this book bask'"
+     },
+     {
+      "id": "1102748658804119127",
+      "why": "on-screen text: 'A; M; il'"
+     },
+     {
+      "id": "586593920260439218",
+      "why": "on-screen text: 'Diy gift ideas part 5; G8; m; reasons'"
+     },
+     {
+      "id": "981432943788159603",
+      "why": "on-screen text: '#\u53ef\u4e50\u4e2d\u56fd'"
+     },
+     {
+      "id": "578290408408917039",
+      "why": "unusable crop 640x640"
+     },
+     {
+      "id": "1118933469901071889",
+      "why": "unusable crop 352x640"
+     },
+     {
+      "id": "946811521632038493",
+      "why": "unusable crop 540x960"
+     },
+     {
+      "id": "977070081650460928",
+      "why": "unusable crop 576x1024"
+     },
+     {
+      "id": "733453489332450095",
+      "why": "on-screen text: '\u767e\u6709\u6709'"
+     },
+     {
+      "id": "281543725073542",
+      "why": "on-screen text: 'Labe sfprde; pd ateke; \u4eca\u5929\u6559\u5927\u5bb6\u8fd9\u4e2a\u793c\u7269\u5305\u88c5\u7684\u6559\u7a0b; \u8fd9\u91cc\u50cf\u6211\u8fd9\u6837\u5f80\u4e0b\u5377'"
+     },
+     {
+      "id": "33425222231292441",
+      "why": "unusable crop 576x1024"
+     },
+     {
+      "id": "1100215383952680294",
+      "why": "on-screen text: '(A) How much mortgage paymc; (A) The house may loo'"
+     }
+    ],
+    "review_status": "accept",
+    "score": {
+     "blockers": [],
+     "dimensions": {
+      "freshness": {
+       "evidence": "fresh",
+       "points": 10
+      },
+      "look_fit": {
+       "evidence": "look words ['simple'] (+5); scene words [] (+0)",
+       "points": 5
+      },
+      "no_on_screen_text": {
+       "evidence": "OCR: no on-screen text or logo",
+       "points": 30
+      },
+      "technical": {
+       "evidence": "720x1280, 34.1s (need 7.0s)",
+       "points": 16
+      }
+     },
+     "minimum": 60,
+     "passes": true,
+     "review_status": "accept",
+     "total": 61,
+     "unknown_dimensions": []
+    },
+    "stretch_pick": false,
+    "text": {
+     "bands": [],
+     "framing": [
+      {
+       "fraction_of_height": 0.183,
+       "rows": [
+        6,
+        123
+       ]
+      },
+      {
+       "fraction_of_height": 0.192,
+       "rows": [
+        0,
+        123
+       ]
+      },
+      {
+       "fraction_of_height": 0.142,
+       "rows": [
+        90,
+        181
+       ]
+      }
+     ],
+     "reason": "no persistent glyph-like band; uniform framing bands [(6, 123), (0, 123)]",
+     "text_suspected": false,
+     "uniform": [
+      [
+       6,
+       123
+      ],
+      [
+       0,
+       123
+      ],
+      [
+       90,
+       181
+      ]
+     ]
+    },
+    "title": "Outstanding Storage Box Ideas You Can Make in a Few Hours"
+   }
+  },
+  "audio": {
+   "bytes": 3528265,
+   "creator": null,
+   "path": "/home/runner/work/_temp/beast-scratch/20261204T234337Z-243f1a/assets/track_6974451099088455681.m4a",
+   "pin_url": null,
+   "sha256": "00c22a83470239aa6f22d2ad19204bcea90497290b9108212367b70b2492b4ec",
+   "source": "audi0-scraper:/v1/trending",
+   "stable_id": "6974451099088455681",
+   "usage_clearance": "unknown"
+  },
+  "audio_features": {
+   "band_energy_pct": {
+    "bass": 14.8,
+    "high": 0.0,
+    "mid": 85.2
+   },
+   "duration_s": 215.71,
+   "file": "track_6974451099088455681.m4a",
+   "key_estimate": "E minor",
+   "loudness_curve_db": [
+    -24.8,
+    -26.5,
+    -25.6
+   ],
+   "onset_density_per_s": 0.87,
+   "peak_db": -4.3,
+   "rms_db": -25.6,
+   "spectral_centroid_hz": 507.7,
+   "tempo_bpm": 68.0,
+   "zero_crossing_rate": 0.0391
+  },
+  "background": {
+   "bytes": 7238771,
+   "creator": "pre-school ideas\u200d",
+   "path": "/home/runner/work/_temp/beast-scratch/20261204T234337Z-243f1a/assets/cand_1_0.mp4",
+   "pin_url": "https://www.pinterest.com/pin/647181408971527959/",
+   "sha256": "26c19ba4c9208ab4f11b82247acf7c853cd262fe54edbe08de3f10e6cd90d75d",
+   "source": "pinterest",
+   "stable_id": "647181408971527959",
+   "usage_clearance": "unknown"
+  },
+  "content": {
+   "attempts": 3,
+   "audience_moment": {
+    "audience_cluster": "making and maintaining friends",
+    "emotional_tension": "you actually want to stay and talk, but you're already rehearsing how to leave without it looking like an escape",
+    "observable_behaviour": "they stop the trolley, smile too wide, say 'oh my god hi' a beat too loud, then rock on their heels while the chat stalls",
+    "private_worry": "they'll think I'm only being friendly because I got caught",
+    "situation": "Saturday afternoon, supermarket aisle, bumping into someone from class you haven't texted in weeks"
+   },
+   "card_compiled_by": "llm:meta-api",
+   "card_degraded": false,
+   "critic": {
+    "caption_value": 3,
+    "critical_min": 4.0,
+    "distinctiveness": 4,
+    "emotional_truth_dignity": 4,
+    "evidence": "\u201cone wonky wheel holding the milk\u201d grounds the supermarket moment; \u201ci\u2019m not trying to leave so i can stay longer\u201d names the wish to keep talking. \u201ci would've stopped anyway\u201d adds a small reassurance.",
+    "format_fit": 5,
+    "hard_fail": null,
+    "natural_voice": 4,
+    "passed": true,
+    "product_trust": 5,
+    "recognition_authenticity": 4,
+    "rewrite_notes": "The caption repeats the reassurance rather than adding a new angle. Make the stalled chat or rocking-on-heels moment more specific, and give the caption a distinct beat.",
+    "scene_specificity": 4,
+    "sendability_who": "Someone who bumps into a former classmate at the supermarket and genuinely wants them to know the chat isn\u2019t just politeness; they\u2019d send it to that classmate.",
+    "shareability": 3,
+    "supporting_min": 3.0
+   },
+   "ladder": [
+    {
+     "attempt": 1,
+     "level": 2,
+     "why": [
+      "anchor=True",
+      "private=False",
+      "turn=False"
+     ]
+    },
+    {
+     "attempt": 2,
+     "level": 3,
+     "why": [
+      "anchor=True",
+      "private=False",
+      "turn=True"
+     ]
+    },
+    {
+     "attempt": 3,
+     "level": 2,
+     "why": [
+      "anchor=True",
+      "private=False",
+      "turn=False"
+     ]
+    }
+   ],
+   "topic_id": "supermarket-aisle-exit-plan"
+  },
+  "delivery": {
+   "at": "2026-12-04T23:59:45Z",
+   "channel": "telegram",
+   "ok": true
+  },
+  "drift": {
+   "sat_delta": 2.08,
+   "yavg_delta": 76.3
+  },
+  "format_id": "social_moment_loop_v1",
+  "grade": {
+   "applied": false,
+   "brightness": 1.0,
+   "raw": {
+    "sat": 11.03,
+    "yavg": 156.1
+   },
+   "saturate": 1.0,
+   "why": "no colour grading"
+  },
+  "measured": {
+   "sat": 10.42,
+   "yavg": 154.9
+  },
+  "output": {
+   "bytes": 5510432,
+   "duration_s": 7.0,
+   "path": "/home/runner/work/beast-engine/beast-engine/outputs/previews/social_moment_loop_v1-live-20261204T234337Z-243f1a.mp4",
+   "sha256": "10e1feb0d870c30dd73eed067cd50246d7686f13a70791a6c8334f8761f2e189"
+  },
+  "payload": {
+   "_schema_version": "1.0",
+   "audio": {
+    "rights": "preview_only",
+    "source": "audi0-scraper:/v1/trending",
+    "stable_id": "6974451099088455681",
+    "title": "Classic classical gymnopedie solo piano(1034554)"
+   },
+   "background_query": "supermarket aisle shopping trolley wonky wheel hand holding milk carton",
+   "caption": "for the record, i would've stopped anyway",
+   "director": {
+    "audio": {
+     "director_vendor": "meta-api",
+     "sonic_analysis": "A sparse, looping groove with soft drums and a slightly off-kilter wobble that stretches the pauses between the short lines and lets the last line hang.",
+     "tiktok_query": "lofi",
+     "tiktok_search_query": "lofi"
+    },
+    "visual": {
+     "director_vendor": "meta-api",
+     "pinterest_query": "supermarket aisle aesthetic",
+     "pinterest_search_query": "supermarket aisle aesthetic",
+     "semantic_analysis": "A warm, softly lit supermarket aisle where a paused cart and held milk turn an everyday errand into a slow, lingering moment."
+    }
+   },
+   "hookLines": [
+    "i'm planning my exit",
+    "one wonky wheel",
+    "holding the milk"
+   ],
+   "loop_hypothesis": "the last line completes the first as one sentence, planning an exit so you can stay longer, so on replay the exit plan reads as a way to stay, not a way to leave",
+   "payoffLines": [
+    "while you talk",
+    "i'm not trying to leave",
+    "so i can stay longer"
+   ],
+   "provenance": {
+    "creator": "pre-school ideas\u200d",
+    "pin_id": "647181408971527959",
+    "pin_url": "https://www.pinterest.com/pin/647181408971527959/",
+    "source": "pinterest",
+    "usage_clearance": "unknown"
+   },
+   "text_style": {
+    "fill": "#FFFFFF",
+    "stroke_px": 3,
+    "why": "bright footage (luma 156 > 122): white"
+   },
+   "topic_id": "supermarket-aisle-exit-plan"
+  },
+  "qa": {
+   "attempts": 1,
+   "band_ok": false,
+   "drift": {
+    "sat_delta": 2.08,
+    "yavg_delta": 76.3
+   },
+   "duration_s": 7.0,
+   "gate": {
+    "audio": true,
+    "audio_channels": 2,
+    "audio_codec": "aac",
+    "codec": "h264",
+    "decode_ok": true,
+    "decode_stderr": "",
+    "duration_bounds": [
+     6.4,
+     7.8
+    ],
+    "duration_s": 7.0,
+    "failures": [],
+    "file": "/home/runner/work/_temp/beast-scratch/20261204T234337Z-243f1a/social_moment_loop_v1-live-20261204T234337Z-243f1a.mp4",
+    "fps": 30.0,
+    "fps_raw": "30/1",
+    "height": 1920,
+    "moov_head": true,
+    "ok": true,
+    "pix_fmt": "yuv420p",
+    "probe_error": null,
+    "sar": "1:1",
+    "size_bytes": 5510432,
+    "width": 1080
+   },
+   "gate_ok": true,
+   "measured": {
+    "sat": 10.42,
+    "yavg": 154.9
+   },
+   "ok": false,
+   "targets": {
+    "sat": 8.34,
+    "sat_tol": 4.0,
+    "yavg": 78.6,
+    "yavg_tol": 20.0
+   },
+   "text_frame0": {
+    "band": [
+     0.3,
+     0.61
+    ],
+    "bright_fraction": 0.6319,
+    "ok": true,
+    "threshold": 165
+   }
+  },
+  "qa_ok": false,
+  "render": {
+   "quality": "delivery",
+   "seconds": 36.6
+  },
+  "rendered_at": "2026-12-04T23:59:41Z",
+  "run_id": "20261204T234337Z-243f1a",
+  "schema_version": "1.0",
+  "stages": {
+   "asset_intent": {
+    "compiled_by": "llm:meta-api",
+    "core_human_moment": "She is standing in a supermarket aisle holding milk, mentally rehearsing how to leave while actually wanting to stay longer and keep listening.",
+    "degraded": false,
+    "ok": true,
+    "queries": [
+     "hand holding milk carton in supermarket"
+    ]
+   },
+   "audio": {
+    "clearance": "unknown",
+    "distance": 0.5274,
+    "keywords": [
+     {
+      "keyword": "lofi",
+      "rows": 5
+     }
+    ],
+    "ok": true,
+    "score": 100,
+    "stable_id": "6974451099088455681",
+    "title": "Classic classical gymnopedie solo piano(1034554)"
+   },
+   "audio_validation": {
+    "has_audio": true,
+    "ok": true,
+    "track_distance": 0.5274
+   },
+   "content": {
+    "attempts": 3,
+    "card": "llm:meta-api",
+    "card_degraded": false,
+    "critic": {
+     "caption_value": 3,
+     "distinctiveness": 4,
+     "emotional_truth_dignity": 4,
+     "format_fit": 5,
+     "hard_fail": null,
+     "natural_voice": 4,
+     "product_trust": 5,
+     "recognition_authenticity": 4,
+     "scene_specificity": 4,
+     "shareability": 3
+    },
+    "ladder": 2,
+    "ok": true,
+    "topic_id": "supermarket-aisle-exit-plan"
+   },
+   "delivery": {
+    "delivered": true,
+    "ok": true
+   },
+   "director_audio": {
+    "ok": true,
+    "query": "lofi",
+    "vendor": "meta-api",
+    "why": "A sparse, looping groove with soft drums and a slightly off-kilter wobble that stretches the pauses between the short lines and lets the last line hang."
+   },
+   "director_visual": {
+    "ok": true,
+    "query": "supermarket aisle aesthetic",
+    "vendor": "meta-api",
+    "why": null
+   },
+   "format_selection": {
+    "format_id": "social_moment_loop_v1",
+    "ok": true,
+    "requested": "auto"
+   },
+   "manifest": {
+    "final_path": "/home/runner/work/beast-engine/beast-engine/outputs/previews/social_moment_loop_v1-live-20261204T234337Z-243f1a.mp4",
+    "ok": true,
+    "path": "/home/runner/work/beast-engine/beast-engine/data/template_manifest.json",
+    "persisted": true
+   },
+   "pair_fit": {
+    "advisory": true,
+    "ok": true,
+    "passes": false,
+    "rationale": "literal lane shot 'Outstanding Storage Box Ideas You Can Make in a Fe' paired with 'Classic classical gymnopedie solo piano(' for social_moment_loop_v1.",
+    "score": 41
+   },
+   "pinterest": {
+    "candidates": 1,
+    "hls": false,
+    "lane": "literal",
+    "metrics": {
+     "sat": 11.03,
+     "yavg": 156.1
+    },
+    "ok": true,
+    "passes_minimum": true,
+    "pin_id": "647181408971527959",
+    "query": "hand holding milk carton in",
+    "review_status": "accept",
+    "score": 61,
+    "size": "720x1280",
+    "stretch_pick": false,
+    "text_suspected": false,
+    "title": "Outstanding Storage Box Ideas You Can Make in a Few Hours"
+   },
+   "render": {
+    "attempts": 1,
+    "corrections": false,
+    "ok": true,
+    "seconds": 36.6
+   },
+   "structural_qa": {
+    "gate": {
+     "audio": true,
+     "audio_channels": 2,
+     "audio_codec": "aac",
+     "codec": "h264",
+     "decode_ok": true,
+     "decode_stderr": "",
+     "duration_bounds": [
+      6.4,
+      7.8
+     ],
+     "duration_s": 7.0,
+     "failures": [],
+     "file": "/home/runner/work/_temp/beast-scratch/20261204T234337Z-243f1a/social_moment_loop_v1-live-20261204T234337Z-243f1a.mp4",
+     "fps": 30.0,
+     "fps_raw": "30/1",
+     "height": 1920,
+     "moov_head": true,
+     "ok": true,
+     "pix_fmt": "yuv420p",
+     "probe_error": null,
+     "sar": "1:1",
+     "size_bytes": 5510432,
+     "width": 1080
+    },
+    "ok": true
+   },
+   "text_style": {
+    "fill": "#FFFFFF",
+    "ok": true,
+    "stroke_px": 3,
+    "why": "bright footage (luma 156 > 122): white"
+   },
+   "visual_qa": {
+    "advisory": true,
+    "band_ok": false,
+    "drift": {
+     "sat_delta": 2.08,
+     "yavg_delta": 76.3
+    },
+    "measured": {
+     "sat": 10.42,
+     "yavg": 154.9
+    },
+    "ok": true,
+    "text_frame0": {
+     "band": [
+      0.3,
+      0.61
+     ],
+     "bright_fraction": 0.6319,
+     "ok": true,
+     "threshold": 165
+    }
+   }
+  },
+  "status": "rendered",
+  "template": {
+   "dir": "templates/social_moment_loop_v1",
+   "sha256": "79ddbf9088dabb71f69bafb1ee30fe23b786e6d25148d1e37427636d9c23878c"
+  },
+  "topic_id": "supermarket-aisle-exit-plan"
  }
 ]
